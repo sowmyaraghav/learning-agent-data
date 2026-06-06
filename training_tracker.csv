@@ -1,0 +1,31 @@
+employee_id,employee_name,department,manager,training_type,training_name,scheduled_date,attended,score,certification_earned,notes
+EMP001,Arun Kumar,Information Technology,Rajesh Pillai,Mandatory,Fire Safety & Emergency,2026-04-10,Yes,100,No,Annual compliance
+EMP002,Priya Sharma,Human Resources,Kavitha Sundaram,Mandatory,Workplace Harassment Prevention,2026-04-12,Yes,95,No,Annual compliance
+EMP003,Rahul Singh,Finance,Arjun Nambiar,Mandatory,Anti-Money Laundering,2026-04-15,No,0,No,Missed — reschedule needed
+EMP004,Divya Nair,Marketing,Swathi Rao,Optional,Brand Storytelling Workshop,2026-04-18,Yes,88,No,Voluntary attendance
+EMP005,Karthik Rajan,Information Technology,Rajesh Pillai,Mandatory,ISO 27001 Security Awareness,2026-04-10,Yes,97,Yes,Certified
+EMP006,Sneha Patel,Finance,Arjun Nambiar,Mandatory,Anti-Money Laundering,2026-04-15,No,0,No,Missed — reschedule needed
+EMP007,Vikram Mehta,Information Technology,Rajesh Pillai,Optional,AI & Copilot Tools,2026-04-20,Yes,92,Yes,Certified
+EMP008,Anitha Reddy,Human Resources,Kavitha Sundaram,Mandatory,Workplace Harassment Prevention,2026-04-12,Yes,91,No,Annual compliance
+EMP009,Suresh Babu,Finance,Arjun Nambiar,Mandatory,Financial Controls & SOX,2026-04-22,Yes,74,No,Pass
+EMP010,Meera Iyer,Marketing,Swathi Rao,Optional,Google Analytics Certification Prep,2026-04-25,Yes,89,Yes,Certified
+EMP011,Rajesh Pillai,Information Technology,Deepak Menon,Mandatory,ISO 27001 Security Awareness,2026-04-10,Yes,98,Yes,Certified
+EMP012,Lakshmi Venkat,Human Resources,Kavitha Sundaram,Mandatory,Workplace Harassment Prevention,2026-04-12,No,0,No,Absent
+EMP013,Arjun Nambiar,Finance,Venkat Subramaniam,Mandatory,Financial Controls & SOX,2026-04-22,Yes,82,No,Pass
+EMP014,Pooja Krishnan,Marketing,Swathi Rao,Mandatory,Fire Safety & Emergency,2026-04-10,Yes,100,No,Annual compliance
+EMP015,Deepak Menon,Information Technology,Manoj Tiwari,Optional,AI & Copilot Tools,2026-04-20,Yes,94,Yes,Certified
+EMP016,Kavitha Sundaram,Human Resources,Revathi Chandran,Mandatory,Workplace Harassment Prevention,2026-04-12,Yes,93,No,Annual compliance
+EMP017,Nikhil Bose,Finance,Arjun Nambiar,Mandatory,Anti-Money Laundering,2026-04-15,No,0,No,Missed — reschedule needed
+EMP018,Swathi Rao,Marketing,Gayathri Mohan,Optional,Brand Storytelling Workshop,2026-04-18,Yes,91,No,Voluntary attendance
+EMP019,Manoj Tiwari,Information Technology,Deepak Menon,Mandatory,ISO 27001 Security Awareness,2026-04-10,Yes,88,No,Pass
+EMP020,Revathi Chandran,Human Resources,Kavitha Sundaram,Optional,Coaching & Mentoring Skills,2026-04-28,Yes,96,Yes,Certified
+EMP021,Sanjay Gopal,Finance,Arjun Nambiar,Mandatory,Financial Controls & SOX,2026-04-22,Yes,69,No,Borderline pass
+EMP022,Nithya Balaji,Marketing,Swathi Rao,Mandatory,Fire Safety & Emergency,2026-04-10,Yes,100,No,Annual compliance
+EMP023,Harish Subramanian,Information Technology,Rajesh Pillai,Mandatory,ISO 27001 Security Awareness,2026-04-10,No,0,No,Absent — flagged
+EMP024,Bhavana Krishnaswamy,Human Resources,Kavitha Sundaram,Optional,Coaching & Mentoring Skills,2026-04-28,Yes,97,Yes,Certified
+EMP025,Venkat Subramaniam,Finance,Sanjay Gopal,Mandatory,Anti-Money Laundering,2026-04-15,Yes,80,No,Pass
+EMP026,Gayathri Mohan,Marketing,Nithya Balaji,Optional,Google Analytics Certification Prep,2026-04-25,Yes,85,Yes,Certified
+EMP027,Ashwin Kumar,Information Technology,Rajesh Pillai,Mandatory,Fire Safety & Emergency,2026-04-10,Yes,100,No,Annual compliance
+EMP028,Padma Seshadri,Human Resources,Kavitha Sundaram,Mandatory,Workplace Harassment Prevention,2026-04-12,Yes,87,No,Annual compliance
+EMP029,Ramesh Natarajan,Finance,Arjun Nambiar,Mandatory,Financial Controls & SOX,2026-04-22,Yes,77,No,Pass
+EMP030,Sunita Agarwal,Marketing,Gayathri Mohan,Mandatory,Fire Safety & Emergency,2026-04-10,No,0,No,Absent
